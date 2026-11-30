@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/
+runs/
+weights/*.pt
+weights/*.onnx
+!weights/.gitkeep
+*.tar
+*.zip
+deliverables_from_colab/
+.DS_Store
+Thumbs.db

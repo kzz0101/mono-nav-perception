@@ -1,0 +1,24 @@
+# Default pinhole camera intrinsics (override per camera or via calibration)
+camera:
+  fx: 720.0
+  fy: 720.0
+  cx: 640.0
+  cy: 360.0
+  image_width: 1280
+  image_height: 720
+  cam_height_m: 1.50
+
+# Real-world object heights (meters) used for pinhole distance estimation.
+# Values match median 3D cuboid priors from Aryan006/cone-distance-v1.
+object_heights_m:
+  cone: 0.97
+  barrier: 1.04
+  barrel: 1.12
+  stop_sign: 0.90
+
+# Display names for bounding-box annotations (e.g., "Cone, 1.5m")
+display_names:
+  cone: "Cone"
+  barrier: "Barrier"
+  barrel: "Barrel"
+  stop_sign: "Stop Sign"
