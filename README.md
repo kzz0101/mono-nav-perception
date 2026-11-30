@@ -102,3 +102,8 @@ Generated locally on CPU with `weights/yolov8n_fp32.onnx --bev`:
 ![Barrier detections with distance and BEV](results/sample_5_barrier.jpg)
 
 ![Stop sign detection with distance and BEV](results/sample_2_stop_sign.jpg)
+
+## License & Dataset Attribution
+
+- Code in this repository is for educational/research use (MIT License).
+- Training and validation data come from [`Aryan006/cone-distance-v1`](https://huggingface.co/datasets/Aryan006/cone-distance-v1); underlying source datasets retain their original licenses (nuScenes and Argoverse 2: non-commercial research; COCO: CC BY 4.0; BDD100K: BSD-3-Clause). Pretrained YOLOv8 weights follow Ultralytics' AGPL-3.0 license.
