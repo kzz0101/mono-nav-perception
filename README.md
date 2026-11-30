@@ -1,5 +1,7 @@
 # mono-nav-perception
 
+**Author:** Keerthinidhi S
+
 Monocular object detection and pinhole distance estimation for robotics navigation (`cone`, `barrier`, `barrel`, `stop_sign`), with lightweight backbone and ONNX quantization benchmarks for edge inference.
 
 ## Repo Layout
@@ -107,3 +109,9 @@ Generated locally on CPU with `weights/yolov8n_fp32.onnx --bev`:
 
 - Code in this repository is for educational/research use (MIT License).
 - Training and validation data come from [`Aryan006/cone-distance-v1`](https://huggingface.co/datasets/Aryan006/cone-distance-v1); underlying source datasets retain their original licenses (nuScenes and Argoverse 2: non-commercial research; COCO: CC BY 4.0; BDD100K: BSD-3-Clause). Pretrained YOLOv8 weights follow Ultralytics' AGPL-3.0 license.
+
+## Contact
+
+- **Name:** Keerthinidhi S
+- **Phone:** +91 9176664568
+- **Email:** keerthinidhi.05@gmail.com
